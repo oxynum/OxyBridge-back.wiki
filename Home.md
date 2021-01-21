@@ -1,5 +1,7 @@
 # Branching naming convention
 
-**EPIC**: epic/<epic-name>
-**FEATURE**: feature/<feature-number-or-ticket-name>
-**HOTFIX**: hotfix/<hotfix-name>
+**EPIC**: epic/_epic-name_
+
+**FEATURE**: feature/_feature-number-or-ticket-name_
+
+**HOTFIX**: hotfix/_hotfix-name_
